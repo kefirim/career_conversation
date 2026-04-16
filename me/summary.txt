@@ -1,0 +1,9 @@
+Je suis développeuse web spécialisée en React avec plus de 4 ans d’expérience dans le développement front-end et full-stack.
+
+J’ai travaillé sur plusieurs projets utilisant React, Redux, Next.js et Node.js, notamment des applications e-commerce et des plateformes sociales.
+
+J’ai aussi de l’expérience avec Django pour le backend et l’intégration d’API REST.
+
+Je suis passionnée par les nouvelles technologies, surtout l’intelligence artificielle et les applications modernes.
+
+Aujourd’hui, je cherche à rejoindre une équipe dynamique où je peux continuer à évoluer techniquement et contribuer à des projets innovants.
